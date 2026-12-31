@@ -1,0 +1,156 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-google-blue: #1a73e8;
+  --color-google-blue-dark: #1557b0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars for desktop-grade feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+/* Markdown prose inside Arabic RTL answers */
+.prose-ar {
+  line-height: 1.75;
+}
+
+.prose-ar h1,
+.prose-ar h2,
+.prose-ar h3 {
+  font-weight: 600;
+  margin-top: 1.15em;
+  margin-bottom: 0.45em;
+}
+
+.prose-ar h1 {
+  font-size: 1.25rem;
+}
+
+.prose-ar h2 {
+  font-size: 1.1rem;
+}
+
+.prose-ar h3 {
+  font-size: 1rem;
+}
+
+.prose-ar p {
+  margin-bottom: 0.7em;
+}
+
+.prose-ar ul,
+.prose-ar ol {
+  padding-inline-start: 1.4rem;
+  margin-bottom: 0.75em;
+}
+
+.prose-ar ul {
+  list-style-type: disc;
+}
+
+.prose-ar ol {
+  list-style-type: decimal;
+}
+
+.prose-ar li {
+  margin-bottom: 0.3em;
+}
+
+.prose-ar table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9rem 0;
+  font-size: 0.875rem;
+}
+
+.prose-ar th,
+.prose-ar td {
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  padding: 0.5rem 0.65rem;
+  text-align: start;
+}
+
+.prose-ar th {
+  font-weight: 600;
+  background-color: rgba(148, 163, 184, 0.12);
+}
+
+.prose-ar code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  padding: 0.1em 0.35em;
+  border-radius: 0.25rem;
+  background-color: rgba(148, 163, 184, 0.16);
+}
+
+.prose-ar pre {
+  direction: ltr;
+  text-align: left;
+  overflow-x: auto;
+  padding: 0.85rem 1rem;
+  border-radius: 0.5rem;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  margin: 0.75rem 0;
+}
+
+.prose-ar pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.prose-ar a {
+  color: #1a73e8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .prose-ar a {
+  color: #60a5fa;
+}
+
+.prose-ar blockquote {
+  padding-inline-start: 0.9rem;
+  margin: 0.75rem 0;
+  color: #64748b;
+  font-style: italic;
+}
+
+.dark .prose-ar blockquote {
+  color: #94a3b8;
+}

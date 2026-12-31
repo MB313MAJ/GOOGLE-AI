@@ -1,0 +1,6 @@
+{
+  "name": "Google AI — مساحة العمل المكتبية",
+  "description": "برنامج حاسوب متكامل لخدمات Google AI باللغة العربية: المحادثة الذكية وبحث جوجل، استوديو الطبقات القابلة للتعديل SVG، تحليل المستندات والملفات، البحث العميق، والبحث الدلالي متعدد الوسائط.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
